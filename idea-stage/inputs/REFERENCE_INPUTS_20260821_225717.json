@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-08-21T22:57:17+08:00",
+  "paper_count": 5,
+  "papers": [
+    {
+      "bytes": 3283577,
+      "filename": "2503.17690v2.pdf",
+      "pages": 11,
+      "sha256": "073e8bd9edda27926612026578318cda2c28141ea4a0473ada55dce8705119f2",
+      "title": "CountLLM: Towards Generalizable Repetitive Action Counting via Large Language Model"
+    },
+    {
+      "bytes": 4484508,
+      "filename": "Jiang_MotionMaster_Generalizable_Text-Driven_Motion_Generation_and_Editing_CVPR_2026_paper.pdf",
+      "pages": 11,
+      "sha256": "18cae7971aebb66c6d3ecac163c1962b9da842923fb426c8af5df3385b739e97",
+      "title": "MotionMaster: Generalizable Text-Driven Motion Generation and Editing"
+    },
+    {
+      "bytes": 3213424,
+      "filename": "Liao_LangPose_Language-Aligned_Motion_for_Robust_3D_Human_Pose_Estimation_WACV_2026_paper.pdf",
+      "pages": 11,
+      "sha256": "9d54395f4dea71223074b5b56ac95530ff93aefa11fc897b30a1fc60809e19c7",
+      "title": "LangPose: Language-Aligned Motion for Robust 3D Human Pose Estimation"
+    },
+    {
+      "bytes": 5530658,
+      "filename": "NeurIPS-2025-hmvlmhuman-motion-vision-language-model-via-moe-lora-Paper-Conference.pdf",
+      "pages": 29,
+      "sha256": "74be15eef3a5dbc0567ff21de8492e876d94860f6e21c3988f5db0c101ece758",
+      "title": "HMVLM: Human Motion Vision Language Model via MoE LoRA"
+    },
+    {
+      "bytes": 675267,
+      "filename": "Rongali_Pose2Lang3D_Distilling_3D_Reasoning_from_2D_Skeletons_via_Language_Supervision_CVPRW_2026_paper.pdf",
+      "pages": 10,
+      "sha256": "286923f6dd06479768cd1dc1483faf62f99335e38e107ea98ed4b38c7a1612ea",
+      "title": "Pose2Lang3D: Distilling 3D Reasoning from 2D Skeletons via Language Supervision"
+    }
+  ],
+  "schema": "aris.reference-input-ledger.v1"
+}
