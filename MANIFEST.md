@@ -12,3 +12,5 @@
 | 2026-08-21 23:20 | /research-lit | idea-stage/inputs/LOCAL_REFERENCE_AUDIT.md | research-lit | Latest local-reference and visual-system audit |
 | 2026-08-21 23:31 | /research-lit | idea-stage/inputs/CURRENT_LITERATURE_AUDIT_20260821_233137.md | research-lit | Versioned current-literature and novelty-threat audit through 2026-08-21 |
 | 2026-08-21 23:31 | /research-lit | idea-stage/inputs/CURRENT_LITERATURE_AUDIT.md | research-lit | Latest current-literature and novelty-threat audit |
+| 2026-08-21 23:47 | /idea-creator | idea-stage/RAW_IDEA_SLATE_20260821_234728.md | idea-creator | Versioned mechanical consolidation of 32 candidates from three GPT-5.6-Sol shards |
+| 2026-08-21 23:47 | /idea-creator | idea-stage/RAW_IDEA_SLATE.md | idea-creator | Latest unranked idea slate for the fresh jury |

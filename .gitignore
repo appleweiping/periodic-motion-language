@@ -24,11 +24,11 @@ AGENTS.md
 .aris/overlay-copy-backup-*/
 .aris/claude-health.*
 
-# Keep auditable run state and review traces when they are created
+# Keep auditable run state; reviewer traces stay project-local per ARIS privacy rules
 !.aris/runs/
 !.aris/runs/*.json
-!.aris/traces/
-!.aris/traces/**
+.aris/traces/
+.aris/meta/events.jsonl
 
 # Local data, checkpoints, and experiment services
 data/
