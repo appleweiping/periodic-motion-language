@@ -210,4 +210,3 @@ Before Introduction or Architecture authoring begins, the accepted scientific co
 - which outputs have ground truth or direct evaluation.
 
 Until that gate passes, only the visual system—not the scientific diagram—is frozen.
-
