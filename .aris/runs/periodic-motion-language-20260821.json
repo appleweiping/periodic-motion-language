@@ -6,11 +6,24 @@
     "provisional_advances": true
   },
   "created": "2026-08-21T15:01:35Z",
-  "updated": "2026-08-21T15:01:37Z",
+  "updated": "2026-08-21T15:36:46Z",
   "gates": {},
   "phases": [
     {
       "phase": "research-lit",
+      "status": "done",
+      "artifact": "idea-stage/inputs/CURRENT_LITERATURE_AUDIT.md",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "codex-gpt-5.6-sol",
+      "executor_family": "openai",
+      "updated": "2026-08-21T15:36:45Z"
+    },
+    {
+      "phase": "idea-creator",
       "status": "running",
       "artifact": null,
       "verdict_id": null,
@@ -20,20 +33,7 @@
       "acceptance_status": null,
       "executor_model": "codex-gpt-5.6-sol",
       "executor_family": "openai",
-      "updated": "2026-08-21T15:01:37Z"
-    },
-    {
-      "phase": "idea-creator",
-      "status": "pending",
-      "artifact": null,
-      "verdict_id": null,
-      "reviewer": null,
-      "reviewer_family": null,
-      "review_independence": null,
-      "acceptance_status": null,
-      "executor_model": "codex-gpt-5.6-sol",
-      "executor_family": "openai",
-      "updated": "2026-08-21T15:01:35Z"
+      "updated": "2026-08-21T15:36:46Z"
     },
     {
       "phase": "novelty-check",
