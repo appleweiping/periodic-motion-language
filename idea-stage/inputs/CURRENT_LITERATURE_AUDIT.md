@@ -150,4 +150,3 @@ The following titles/claims are already indefensible:
 - first interpretable motion-language embedding.
 
 The next ARIS stage must select a falsifiable scientific contract, not a module list.
-
