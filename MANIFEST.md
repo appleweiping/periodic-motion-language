@@ -18,3 +18,9 @@
 | 2026-08-21 23:56 | /presentations | figures/VISUAL_SYSTEM_SPEC.md | visual-design | Latest academic figure system; scientific figure content remains method-gated |
 | 2026-08-21 23:59 | /idea-creator | idea-stage/JURY_SHORTLIST_20260821_235940.md | idea-creator | Versioned same-family provisional shortlist and falsification gates |
 | 2026-08-21 23:59 | /idea-creator | idea-stage/JURY_SHORTLIST.md | idea-creator | Latest provisional primary thesis and backup slate |
+| 2026-08-22 00:33 | /novelty-check | idea-stage/NOVELTY_AUDIT_20260822_003339.md | novelty-check | Initial narrowed event-unit counting audit; later independent review required revision |
+| 2026-08-22 00:53 | /novelty-check | idea-stage/NOVELTY_AUDIT_20260822_005333.md | novelty-check | Revised event-unit/count contract; fresh review rejected advancement |
+| 2026-08-22 01:36 | /novelty-check | idea-stage/NOVELTY_AUDIT_20260822_013623.md | novelty-check | Language-fixed phase-gauge pivot, round 1; independent reviews required revision |
+| 2026-08-22 01:52 | /novelty-check | idea-stage/NOVELTY_AUDIT_20260822_015240.md | novelty-check | Language-fixed phase-gauge pivot, round 2; independent verdicts REJECT and REVISE, with no PASS |
+| 2026-08-22 02:23 | /novelty-check | idea-stage/NOVELTY_AUDIT_20260822_022329.md | novelty-check | Immutable blocked closeout for all investigated ICASSP 2027 routes |
+| 2026-08-22 02:23 | /novelty-check | idea-stage/NOVELTY_AUDIT.md | novelty-check | Latest novelty decision: BLOCKED, all downstream authority zero |

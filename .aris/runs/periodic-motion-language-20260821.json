@@ -6,8 +6,19 @@
     "provisional_advances": true
   },
   "created": "2026-08-21T15:01:35Z",
-  "updated": "2026-08-21T16:00:53Z",
-  "gates": {},
+  "updated": "2026-08-21T18:23:29Z",
+  "gates": {
+    "novelty-check": {
+      "verdict": "BLOCKED",
+      "reasons": [
+        "Candidate b1793d609879cfe164f52760a003c08b33991cc083d7471751aa79865e5d607e received REJECT in trace 008 and REVISE in trace 009; no positive verdict authorizes advancement.",
+        "The public outputs collapse to a frozen language parser, analytic event detector, ordinary phase estimation, and a fixed O(2) binder.",
+        "The required modality-consistent repeated-take asset floor and ICASSP schedule are not evidenced.",
+        "All reviewer authority fields are zero; downstream phases remain unauthorized."
+      ],
+      "updated": "2026-08-21T18:23:29Z"
+    }
+  },
   "phases": [
     {
       "phase": "research-lit",
@@ -37,16 +48,16 @@
     },
     {
       "phase": "novelty-check",
-      "status": "running",
-      "artifact": null,
-      "verdict_id": null,
-      "reviewer": null,
-      "reviewer_family": null,
-      "review_independence": null,
+      "status": "done",
+      "artifact": "idea-stage/NOVELTY_AUDIT.md",
+      "verdict_id": ".aris/traces/novelty-check/2026-08-22_run01/008-phase-gauge-round2-redteam/response.md",
+      "reviewer": "gpt-5.6-sol",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
       "acceptance_status": null,
       "executor_model": "codex-gpt-5.6-sol",
       "executor_family": "openai",
-      "updated": "2026-08-21T16:00:53Z"
+      "updated": "2026-08-21T18:23:29Z"
     },
     {
       "phase": "research-review",
