@@ -6,7 +6,7 @@
     "provisional_advances": true
   },
   "created": "2026-08-21T15:01:35Z",
-  "updated": "2026-08-21T15:36:46Z",
+  "updated": "2026-08-21T16:00:53Z",
   "gates": {},
   "phases": [
     {
@@ -24,6 +24,19 @@
     },
     {
       "phase": "idea-creator",
+      "status": "provisional",
+      "artifact": "idea-stage/JURY_SHORTLIST.md",
+      "verdict_id": ".aris/traces/idea-creator/2026-08-21_run01/004-round-1-fresh-jury.response.md",
+      "reviewer": "gpt-5.6-sol",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "executor_model": "codex-gpt-5.6-sol",
+      "executor_family": "openai",
+      "updated": "2026-08-21T16:00:52Z"
+    },
+    {
+      "phase": "novelty-check",
       "status": "running",
       "artifact": null,
       "verdict_id": null,
@@ -33,20 +46,7 @@
       "acceptance_status": null,
       "executor_model": "codex-gpt-5.6-sol",
       "executor_family": "openai",
-      "updated": "2026-08-21T15:36:46Z"
-    },
-    {
-      "phase": "novelty-check",
-      "status": "pending",
-      "artifact": null,
-      "verdict_id": null,
-      "reviewer": null,
-      "reviewer_family": null,
-      "review_independence": null,
-      "acceptance_status": null,
-      "executor_model": "codex-gpt-5.6-sol",
-      "executor_family": "openai",
-      "updated": "2026-08-21T15:01:35Z"
+      "updated": "2026-08-21T16:00:53Z"
     },
     {
       "phase": "research-review",
