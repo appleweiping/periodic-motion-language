@@ -1,0 +1,48 @@
+# Local third-party literature (tracked by hash/citation, not redistributed)
+recommend paper/*.pdf
+
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Project-local ARIS installation (portable provenance is in ARIS_LOCK.md)
+.agents/
+AGENTS.md
+.aris/installed-skills-codex.txt*
+.aris/skills-declined-codex.txt
+.aris/tools/
+.aris/overlay-copy-backup-*/
+.aris/claude-health.*
+
+# Keep auditable run state; reviewer traces stay project-local per ARIS privacy rules
+!.aris/runs/
+!.aris/runs/*.json
+.aris/traces/
+.aris/meta/events.jsonl
+
+# Local data, checkpoints, and experiment services
+data/
+checkpoints/
+wandb/
+mlruns/
+
+# Scratch renders and temporary build products
+tmp/
+*.tmp
+*.bak
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

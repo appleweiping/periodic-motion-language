@@ -1,0 +1,89 @@
+{
+  "run_id": "periodic-motion-language-20260821",
+  "executor_model": "codex-gpt-5.6-sol",
+  "executor_family": "openai",
+  "policy": {
+    "provisional_advances": true
+  },
+  "created": "2026-08-21T15:01:35Z",
+  "updated": "2026-08-21T18:23:29Z",
+  "gates": {
+    "novelty-check": {
+      "verdict": "BLOCKED",
+      "reasons": [
+        "Candidate b1793d609879cfe164f52760a003c08b33991cc083d7471751aa79865e5d607e received REJECT in trace 008 and REVISE in trace 009; no positive verdict authorizes advancement.",
+        "The public outputs collapse to a frozen language parser, analytic event detector, ordinary phase estimation, and a fixed O(2) binder.",
+        "The required modality-consistent repeated-take asset floor and ICASSP schedule are not evidenced.",
+        "All reviewer authority fields are zero; downstream phases remain unauthorized."
+      ],
+      "updated": "2026-08-21T18:23:29Z"
+    }
+  },
+  "phases": [
+    {
+      "phase": "research-lit",
+      "status": "done",
+      "artifact": "idea-stage/inputs/CURRENT_LITERATURE_AUDIT.md",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "codex-gpt-5.6-sol",
+      "executor_family": "openai",
+      "updated": "2026-08-21T15:36:45Z"
+    },
+    {
+      "phase": "idea-creator",
+      "status": "provisional",
+      "artifact": "idea-stage/JURY_SHORTLIST.md",
+      "verdict_id": ".aris/traces/idea-creator/2026-08-21_run01/004-round-1-fresh-jury.response.md",
+      "reviewer": "gpt-5.6-sol",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": "provisional",
+      "executor_model": "codex-gpt-5.6-sol",
+      "executor_family": "openai",
+      "updated": "2026-08-21T16:00:52Z"
+    },
+    {
+      "phase": "novelty-check",
+      "status": "done",
+      "artifact": "idea-stage/NOVELTY_AUDIT.md",
+      "verdict_id": ".aris/traces/novelty-check/2026-08-22_run01/008-phase-gauge-round2-redteam/response.md",
+      "reviewer": "gpt-5.6-sol",
+      "reviewer_family": "openai",
+      "review_independence": "same-family",
+      "acceptance_status": null,
+      "executor_model": "codex-gpt-5.6-sol",
+      "executor_family": "openai",
+      "updated": "2026-08-21T18:23:29Z"
+    },
+    {
+      "phase": "research-review",
+      "status": "pending",
+      "artifact": null,
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "codex-gpt-5.6-sol",
+      "executor_family": "openai",
+      "updated": "2026-08-21T15:01:35Z"
+    },
+    {
+      "phase": "research-refine-pipeline",
+      "status": "pending",
+      "artifact": null,
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "codex-gpt-5.6-sol",
+      "executor_family": "openai",
+      "updated": "2026-08-21T15:01:35Z"
+    }
+  ]
+}
